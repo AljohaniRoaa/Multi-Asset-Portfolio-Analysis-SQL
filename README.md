@@ -1,4 +1,4 @@
-# Multi-Asset Financial Portfolio Analysis (SQL)
+# Multi-Asset Financial Portfolio Risk-Return SQL & Power BI Project
 
 ## Project Overview
 This project constructs an end-to-end data pipeline within SQL Server to ingest, clean, and extract risk-return metrics for a multi-asset portfolio consisting of Coca-Cola, Toyota, Intel, and BMW, spanning up to 40+ years of daily historical market data.
