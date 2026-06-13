@@ -26,3 +26,6 @@ The data pipeline successfully processed and aggregated the historical market en
 1. Clone this repository.
 2. Target your local instance database environment.
 3. Execute `portfolio_analysis.sql` to instantiate the underlying view and populate the analytical summaries.
+
+
+![Multi-Asset Financial Portfolio Dashboard](Screenshot%202026-06-13%20104827.png)
